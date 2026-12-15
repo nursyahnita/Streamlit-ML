@@ -4,6 +4,8 @@ import numpy as np
 import matplotlib.pyplot as plt
 import joblib
 import os
+import sklearn
+print(sklearn.__version__)
 
 st.set_page_config(page_title="Prediksi Kesehatan Mental Gen Z", layout="wide")
 
